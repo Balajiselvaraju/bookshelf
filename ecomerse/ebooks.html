@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        .dropbtn {
+          background-color:#101115;
+          color: white;
+          font-family: cursive;
+         
+          font-size: 22px;
+          border: none;
+          
+        }
+        
+        .dropdown {
+          position: relative;
+          display: inline-block;
+         
+        }
+        
+        .dropdown-content {
+          display: none;
+          position: absolute;
+          background-color: #f1f1f1;
+          min-width: 160px;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          z-index: 1;
+        }
+        
+        .dropdown-content a {
+          color: black;
+          padding: 12px 16px;
+          text-decoration: none;
+          display: block;
+        }
+        
+        .dropdown-content a:hover {background-color: #ddd;}
+        
+        .dropdown:hover .dropdown-content {display: block;}
+        
+        .dropdown:hover .dropbtn {background-color: #3e8e41;}
+        </style>
+</head>
+<body>
+    <header >
+        <h2>Bookshelf</h2>
+        <nav>
+            <ul>
+              <img src="https://cdn-icons-png.flaticon.com/128/3293/3293413.png" class="icon3" height="23px" width="23px" alt="">
+                <li><a href="">Home</a></li>
+                <img src="https://cdn-icons-png.flaticon.com/128/10276/10276686.png" class="icon5" height="23px" width="23px" alt="">
+                <li><a href="#abt">About</a></li>
+                <div class="dropdown">
+                  <img src="https://cdn-icons-png.flaticon.com/128/5832/5832416.png" class="icon4" height="25px" width="25px" alt="">
+                    <button class="dropbtn">Books</button>
+                    <div class="dropdown-content">
+                      <a href="spider.html">Spider Man</a>
+                      <a href="batman.html">Bat Man</a>
+                      <a href="ironman.html">Iron Man</a>
+                    </div>
+                  </div>
+                  
+                <li class="cart"><a href="#" id="cartLink">Cart</a></li>
+                
+                <img src="https://cdn-icons-png.flaticon.com/128/428/428173.png" class="icon1" height="30px" width="30px" alt="">
+                <li class="sign"><a href="signup.html">Signup</a></li>
+                <img src="https://cdn-icons-png.flaticon.com/128/10307/10307911.png" class="icon2" height="30px" width="30px" alt="">
+            </ul>
+           
+        </nav>
+        
+    </header>
+    <main>
+      <div> 
+        <h1>Online Bookshelf For You</h1>
+        <p class="con1">Find & Buy Books Online at low prices in India. Wide range of books available</p>
+        <button class="btn"><a href="signup.html"> Started</a></button>
+       
+      </div>
+        <div id="bookshelf" >
+        <img src="pic.png" class="pic1" alt="pic" height="500px">
+      </div>
+        <div class="all">
+        <div class="d1" data-aos="fade-right">
+          <div class="con2">
+            <h1>20M+Books</h1>
+            <img src="https://cdn-icons-png.flaticon.com/128/15917/15917640.png"  class="icon6" height="60px" width="60px"alt="">
+            <p class="p1">20M + Books Available at low price in Bookshelf, find your favorite books and Authors here.</p>
+          </div>
+        </div>
+        <div class="d2" data-aos="fade-left">
+          <div class="con3">
+            <h1>Your Favourite</h1>
+            <img src="https://cdn-icons-png.flaticon.com/128/6930/6930129.png"  class="icon7" height="60px" width="60px"alt="">
+            <p class="p2">Bookmark your favourite books, categorize it and read it later. Highlight what inspires you in the book.</p>
+          </div>
+        </div>
+          
+      </main>
+      <h1 class="head2">Top Three Books Sold Out <br>In This Mounth</h1>
+      <div class="container" data-aos="flip-up">
+        <div class="card">
+        <div class="face face1">
+          <div class="content">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsWpVhTGEmjnyXvQeqNR3I1crbheCsBwtOBHT2ehaQDhuqE4zB" alt="">
+          </div>
+        </div>
+        <div class="face face2">
+          <div class="content">
+            <p> Title: Iron Man<br>Author:  Peter David <br>Language: English <br>Country:  US</p>
+            <a href="https://www.goodreads.com/book/show/2599400-iron-man" type="button">More Info</a>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="face face1">
+          <div class="content">
+           
+        <img src="https://upload.wikimedia.org/wikipedia/en/a/a8/Amazing_Spider-Man_v3_539.jpg" alt="">
+          </div>
+        </div>
+        <div class="face face2">
+          <div class="content">
+            <p> Title: Spider-Man: Back in Black<br>Author:J. Michael Straczynski<br>Language:English <br>Country:US</p>
+            <a href="https://en.wikipedia.org/wiki/Spider-Man:_Back_in_Black" type="button">More Info</a>
+           
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="face face1">
+          <div class="content">
+            <img src="https://upload.wikimedia.org/wikipedia/en/3/32/Killingjoke.JPG" alt="">
+          </div>
+        </div>
+        <div class="face face2">
+          <div class="content">
+            <p> Title:Batman: The Killing Joke<br>Author:Alan Moore<br>Language:English <br>Country:US</p>
+            <a href="https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke" type="button">More Info</a>
+          </div>
+        </div>
+      </div>
+    </div>			 
+      <div class="main2">
+        <h1 class="head1">eBooks for Instant Download</h1>
+        <div class="images"  data-aos="zoom-out-right">
+          
+          <a href="https://archive.org/download/rich-dad-poor-dad_202106/Rich%20Dad%20Poor%20Dad.pdf"><img src="https://m.media-amazon.com/images/I/51u8ZRDCVoL._SY445_SX342_.jpg" alt="" height="400px" width="300px"></a>
+          <a href="https://online.fliphtml5.com/kidyi/urgx/"><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS_WcWCU3h6ZPFgbdP-9y_koWAWv7bVWsji1duxJ7AVPL8XWsmg-JqXxg2aBE4Ur7HpXBfwIjvXW-gjtSXUDVRFRJXQGDs1ctncYzRpXJKLwfRg15okXbuhiQ&usqp=CAc" alt="" height="400px" width="300px"></a>
+          <a href="https://www.law-of-attraction-haven.com/support-files/the-power-of-positive-thinking.pdf"><img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRFFNvKNotV0wgXdl3sSpoYVyK-mO_ibliV-ULa6IPwsOuo9gr1XlxzHmhKIGg5yuiICrKW_BZzhtSbtAB77lDQyNWh6KuIVaG2hrjuLKbiOSyolPykmF8O&usqp=CAc" alt="" height="400px" width="300px"></a>
+          <a href="https://farran.abwe.org/uploads/9/7/1/2/97128822/how_to_talk_to_anyone.pdf"><img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSKq_r1xnKUo0E5nlm0bT6Ns4_NMKIZGiySlUOyDIsTuuhHsZwqR0OcptTx6QGVyONUILQPEKowGKLjB-tBU9Ve2YDqdBL7kCsBThEy9sKXtPZeD0M8PpDM&usqp=CAc" alt="" height="400px" width="300px"></a>
+        </div>
+      </div>
+      <div class="aim" data-aos="zoom-out-left">
+        <h1 class="head2">Ours Aim</h1>
+        <p class="par1">The aim of an online book store is to provide customers with a convenient and efficient way to purchase books. It can also offer a wider selection of books than a traditional brick-and-mortar bookstore, and it can often offer lower prices.</p>
+        <p class="par1">Reading is an excellent method of reducing stress. A 2009 study from Mindlab International at the University of Sussex found that reading was able to reduce stress levels by 68%. That made it more effective than other soothing activities like taking a walk or listening to music.</p>
+      </div>
+     <footer data-aos="zoom-out-up">
+      <h1 class="head3" id="abt">About us</h1>
+      <div class="payh1">Payment Options</div>
+      <div class="paymentimg">
+          <div><img src="https://covernest.com/Images/PartnerLogo/master-card.jpg" alt="" height="40"></div>
+          <div><img src="https://covernest.com/Images/PartnerLogo/visa-card.jpg" alt="" height="40"></div>
+          <div><img src="https://covernest.com/Images/PartnerLogo/rupay-card.jpg" alt="" height="40"></div>
+          <div><img src="https://covernest.com/Images/PartnerLogo/american-express-card.jpg" alt="" height="40"></div>
+          <div><img src="https://covernest.com/Images/PartnerLogo/net-banking.jpg" alt="" height="40"></div>
+          <div><img src="https://covernest.com/Images/PartnerLogo/paytm.jpg" alt="" height="40"></div>
+      </div>
+      <div class="contact" >
+        <div class="conlogo" >
+        <div><a href="https://www.facebook.com/CoverNest/" target="_blank"><img src=https://cdn-icons-png.flaticon.com/128/5968/5968764.png alt="" height="40"></a></div>
+        <div><a href=https://x.com/covernest target="_blank"><img src=https://cdn-icons-png.flaticon.com/128/4494/4494477.png alt="" height="40"></a></div>
+        <div><a href=https://www.instagram.com/covernest_insurance target="_blank"><img src=https://cdn-icons-png.flaticon.com/128/4138/4138124.png alt="" height="40"></a></div>
+        <div><a href=https://www.linkedin.com/company/covernest target="_blank"><img src=https://cdn-icons-png.flaticon.com/128/4494/4494497.png alt="" height="40"></a></div>
+        <div><a href=https://www.youtube.com/channel/UCBeGlWyPS3N8v31B8twSl0A target="_blank"><img src=https://cdn-icons-png.flaticon.com/128/4494/4494485.png alt="" height="40"></a></div>
+        </div>
+        <div class="conparagraph">
+            <P>About Us  |  Contact Us  |  Privacy & Security Policy  |  Terms & Conditions  |  Disclaimer  | Insurance Companies  | Blog</P>
+        </div>
+    </div>
+
+     </footer>
+      
+     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+     <script>
+       AOS.init();
+     </script>
+    
+    
+    
+</body>
+</html>
